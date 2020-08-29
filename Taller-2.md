@@ -16,7 +16,7 @@ Los test implementados usando puppeteer están en: [Codigo Puppeteer](https://gi
 
 ### Ventajas y Desventajas comparado con Puppeteer
 
-TODO
+Tanto puppeteer como Playwright son herramientas diseñadas en node para la creación de pruebas automáticas basadas en promesas, Playwright permite probar utilizando diferentes browsers a diferencia de puppeteer que solamente trabaja con chrome. Además, Playwright permite realizar pruebas utilizando webkit por lo cual permite pruebas en IOS lo cual puppeteer no permite. Por otra parte, puppeteer tiene más tiempo activo por lo cual cuenta con mayor soporte que Playwright lo cual hace que la curva sea menor.
 
 ## Tabla de comparación
 
