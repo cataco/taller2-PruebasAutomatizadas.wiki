@@ -6,7 +6,7 @@ Los test implementados usando cypress estan en:  [Codigo Cypress](https://github
 
 ## Protractor
 
-Los test implementados usando protractor están en: TODO
+Los test implementados usando protractor están en: [Codigo protractor](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/protractor/e2e/src/app.e2e-spec.ts)
 
 ## Puppeteer
 
