@@ -18,14 +18,19 @@ Los test implementados usando cypress estan en:  [Codigo Cypress](https://github
 
 En la siguiente gráfica se observa como son menores los tiempos de ejecución en modo headless, con un promedio de 18.45 segundos, mientras en modo headful el promedio fue de 27.65 segundos. Cabe anotar que hay factores como la velocidad de conexión de internet que pueden haber influido en estos resultados.
 
+![](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/TiempoCypress.png)
+
 * **% CPU:**
 
 En la siguiente gráfica se observa como son menores los porcentajes de CPU usados en modo headless, con un promedio de 250.4, mientras en modo headful el promedio fue de 399.25. 
+
+![](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/CPU%20CYpress.png)
 
 * **RAM:**
 
 En la siguiente gráfica se observa como son menores los valores de memoria RAM usados en modo headless, con un promedio de 936 MB, mientras en modo headful el promedio fue de 1027.15 MB. 
 
+![](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/RAMCypress.png)
 
 ## Protractor
 
