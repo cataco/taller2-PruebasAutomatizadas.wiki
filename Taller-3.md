@@ -6,7 +6,11 @@ Los test implementados usando cypress estan en:  [Codigo Cypress](https://github
 
 ### Métricas de ejecución de las pruebas en modo Headless
 
+![](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/Tabla%20Headless.png)
+
 ### Métricas de ejecución de las pruebas en modo Headful
+
+![](https://github.com/cataco/taller2-PruebasAutomatizadas/blob/master/Tabla%20Headful.png)
 
 ### Comparación
 
