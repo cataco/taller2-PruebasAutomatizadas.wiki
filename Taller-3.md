@@ -41,3 +41,4 @@ Los test implementados usando protractor están en: [Codigo protractor](https://
 Los test implementados usando puppeteer están en: [Codigo Puppeteer](https://github.com/cataco/taller2-PruebasAutomatizadas/tree/master/puppeteer)
 
 ## Playwright
+
